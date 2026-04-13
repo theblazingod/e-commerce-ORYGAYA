@@ -17,7 +17,7 @@
         "laravel/framework": "^11.0",
         "laravel/octane": "^2.3",
         "laravel/sanctum": "^4.0",
-        "laravel/tinker": "^2.9",
+        "laravel/tinker": "^3.0",
         "livewire/livewire": "^3.5",
         "orangehill/iseed": "^3.0",
         "spatie/laravel-menu": "^4.2",
